@@ -66,3 +66,5 @@ body.day {
 .shot.chart img { height: auto; aspect-ratio: auto; object-fit: contain; background: none; }
 .shot.chart a:hover { opacity: 1; }
 .day-page .lede + .shot.chart { margin-top: 0; }
+
+.day-page .updated { margin: 0 0 20px; font: 300 11px 'DM Mono', monospace; letter-spacing: 3px; color: #7f89b5; }
