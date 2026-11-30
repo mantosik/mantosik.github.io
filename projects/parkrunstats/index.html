@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>parkrun stats - mantosik - a personal constellation</title>
+<meta name="description" content="Attendance, returning runners and age groups at Pole Mokotowskie parkrun, 2018-2026, from scraped results pages.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@300&family=Newsreader:ital,opsz,wght@0,6..72,300;1,6..72,300&display=swap" rel="stylesheet">
+<link rel="icon" href="../../favicon.ico" sizes="32x32">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../projects.css">
+</head>
+<body class="day">
+  <header class="nightfall">
+    <a class="star" href="../">All projects</a>
+    <nav class="day-nav" aria-label="Secondary">
+      <a href="../../now.html">Now</a>
+      <a href="../../elsewhere.html">Elsewhere</a>
+    </nav>
+  </header>
+
+  <main class="day-page day-page-wide">
+    <p class="eyebrow">PROJECT</p>
+    <h1 class="project-title">parkrun stats</h1>
+    <p class="lede"><em>What seven years of Saturday mornings at Pole Mokotowskie look like in numbers.</em></p>
+
+    <figure class="shot chart">
+      <a href="polemokotowskie_attendance.png"><img src="polemokotowskie_attendance.png" width="1784" height="695" alt="Bar chart of runners and volunteers at each Pole Mokotowskie parkrun from December 2018 to November 2026. Attendance sits around 50 a week before 2020, stops for the pandemic until mid-2021, then climbs to 100-150 by 2025-2026."></a>
+      <figcaption>Fig. 1 - Runners and volunteers at every event. Orange bars are special events like Christmas and New Year's Day.</figcaption>
+    </figure>
+
+    <article class="prose">
+      <p>parkrun is a free, timed 5 km held every Saturday morning in parks around the world. Each event publishes its results online - every finisher, their time, their age group, and who volunteered that week.</p>
+      <p>I wanted to see what that looks like over time for my local one, Pole Mokotowskie in Warsaw. Between December 2018 and November 2026 it held 356 events, with 22,469 finishes and 3,974 volunteer slots. The empty stretch in the middle is the pandemic, when parkrun stopped for well over a year.</p>
+      <p>Since the restart, Saturdays have steadily got busier: from around 50 people a week to well over a hundred.</p>
+
+      <h2>Who comes back</h2>
+      <p>Almost everyone who runs there more than once is counted by their barcode, so it's possible to tell a first visit from a return. 5,484 different people have finished at least once, yet about three quarters of all finishes are by someone who has run there before.</p>
+    </article>
+
+    <figure class="shot chart">
+      <a href="polemokotowskie_returning.png"><img src="polemokotowskie_returning.png" width="1784" height="695" alt="Stacked bar chart splitting each event's runners into returning, new, and unknown. Returning runners make up most of every bar."></a>
+      <figcaption>Fig. 2 - New and returning runners at each event.</figcaption>
+    </figure>
+
+    <figure class="shot chart">
+      <a href="polemokotowskie_returning_share.png"><img src="polemokotowskie_returning_share.png" width="1784" height="695" alt="Line chart of the share of returning runners. It rises from 69% in 2019 to 82% in 2021, then settles at 71-74% from 2023 onwards."></a>
+      <figcaption>Fig. 3 - Share of returning runners: single events, an 8-event rolling average, and the yearly figure.</figcaption>
+    </figure>
+
+    <article class="prose">
+      <p>The share of regulars peaked right after the restart, when it was mostly the faithful who came back. As the event grew it drifted down to just over 70% - steady, with a constant trickle of newcomers.</p>
+
+      <h2>Age groups</h2>
+      <p>People in their forties have been the largest group for most of the event's life, at about a third of finishers. Runners aged 50-59 and 18-29 have both grown since the restart, while 30-39 has shrunk.</p>
+    </article>
+
+    <figure class="shot chart">
+      <a href="polemokotowskie_agegroups.png"><img src="polemokotowskie_agegroups.png" width="1864" height="695" alt="Line chart of the share of finishers in each age band over a rolling 26 events. 40-49 leads at around 33%, followed by 30-39 at 21%, 50-59 at 18%, 18-29 at 17%, and under-18 and 60+ at 5% each."></a>
+      <figcaption>Fig. 4 - Share of finishers in each age band, rolling 26 events.</figcaption>
+    </figure>
+
+    <article class="prose">
+      <h2>How</h2>
+      <p>A Python script went through every results page, patiently, the way only a script will on a Saturday. Another one turned it all into charts with matplotlib, after more fussing than I'd like to admit to make sure every week got exactly the same number of pixels. The runners all had to cover the same 5 km, so it seemed only fair.</p>
+
+      <h2>Where it is now</h2>
+      <p>Updated whenever I feel like it. The charts run to November 2026.</p>
+    </article>
+
+    <ul class="links">
+      <li><a href="https://www.parkrun.pl/polemokotowskie/">Pole Mokotowskie parkrun</a></li>    </ul>
+  </main>
+  <script data-goatcounter="https://mantosik.goatcounter.com/count"
+          async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
